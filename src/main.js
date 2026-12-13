@@ -1,3 +1,4 @@
+import "./style.css";
 const $ = (id) => document.getElementById(id);
 const API = "http://127.0.0.1:8765";
 const pad = n => String(n).padStart(2, "0");
