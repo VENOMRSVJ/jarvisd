@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#031014" />
+  <title>J.A.R.V.I.S. — Stark Interface</title>
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">J</span><div><b>J.A.R.V.I.S.</b><small>STARK INDUSTRIES // PERSONAL SYSTEM</small></div></div>
+      <div class="top-center"><span class="live-dot"></span> SYSTEM ONLINE <i></i> SECURE CONNECTION</div>
+      <div class="top-right"><span id="date">-- --- ----</span><strong id="clock">00:00:00</strong></div>
+    </header>
+
+    <main class="hud-grid">
+      <aside class="left-panel">
+        <section class="panel date-panel"><div class="eyebrow">LOCAL DATE / TIME</div><div class="date-ring"><span id="day">--</span><small id="month">---</small></div><p id="weekday">LOADING</p></section>
+        <section class="panel metric-panel"><div class="eyebrow">SYSTEM TELEMETRY</div><div class="metric"><div class="ring small" id="cpu-ring"><span id="cpu">--<small>%</small></span></div><div><b>CPU LOAD</b><small id="cpu-note">Awaiting system link</small></div></div><div class="metric"><div class="ring small alt" id="ram-ring"><span id="ram">--<small>%</small></span></div><div><b>MEMORY</b><small id="ram-note">RAM utilization</small></div></div><div class="metric"><div class="ring small third" id="gpu-ring"><span id="gpu">--<small>%</small></span></div><div><b>NVIDIA GPU</b><small id="gpu-note">Optional telemetry</small></div></div></section>
+        <section class="panel quick-panel"><div class="eyebrow">QUICK LAUNCH</div><button data-app="chrome">◈　CHROME</button><button data-site="youtube">▷　YOUTUBE</button><button data-app="explorer">▤　FILE EXPLORER</button><button data-app="settings">⚙　WINDOWS SETTINGS</button><button data-app="taskmgr">▥　TASK MANAGER</button></section>
+      </aside>
+
+      <section class="center-stage">
+        <div class="orbit-label label-top">NEURAL CORE <span>ACTIVE</span></div>
+        <div class="reactor-wrap"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div><div class="ticks"></div><div class="reactor"><div class="reactor-inner"><div class="core-letter">J</div><small>JARVIS</small></div></div><div class="orbit-dot dot-one"></div><div class="orbit-dot dot-two"></div></div>
+        <div class="assistant-status"><span class="pulse"></span><b id="status">JARVIS SYSTEM READY</b><small id="substatus">AWAITING YOUR COMMAND</small></div>
+        <div class="voice-row"><button id="voice" class="voice-button"><span>◉</span> ACTIVATE VOICE</button><button id="wake" class="wake-button">WAKE WORD: JARVIS</button></div>
+        <div class="command-hint">TRY: “OPEN YOUTUBE” · “SEARCH PALWORLD” · “READ THE NEWS”</div>
+      </section>
+
+      <aside class="right-panel">
+        <section class="panel weather-panel"><div class="eyebrow">WEATHER // ONLINE</div><div class="weather-main"><span class="weather-icon">☼</span><div><strong id="temp">--°</strong><small id="weather-place">Weather unavailable</small></div></div><p id="weather-desc">Connect weather service to display live conditions.</p></section>
+        <section class="panel news-panel"><div class="eyebrow">GLOBAL NEWS FEED <span class="live-dot"></span></div><div id="news-list"><p class="muted">Loading headlines…</p></div><button id="refresh-news" class="text-button">↻ REFRESH NEWS</button></section>
+        <section class="panel media-panel"><div class="eyebrow">MEDIA CONTROL</div><div class="media-title">JARVIS AUDIO SYSTEM</div><div class="media-controls"><button id="vol-down">－</button><div class="volume-track"><span id="volume-fill"></span></div><button id="vol-up">＋</button></div><small id="volume-label">SYSTEM VOLUME · USE WINDOWS MIXER</small></section>
+        <section class="panel storage-panel"><div class="eyebrow">SYSTEM ACTIVITY</div><div class="activity-line"><span>NETWORK</span><b id="network">--</b></div><div class="activity-line"><span>UPTIME</span><b id="uptime">--</b></div><div class="activity-line"><span>API LINK</span><b id="api-state">PREVIEW</b></div></section>
+      </aside>
+    </main>
+    <footer><span>STARK INDUSTRIES</span><span>JARVIS HUD // BUILD 0.1.0</span><span>ALL SYSTEMS NOMINAL</span></footer>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
